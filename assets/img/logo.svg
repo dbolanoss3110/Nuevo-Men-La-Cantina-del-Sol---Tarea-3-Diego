@@ -1,0 +1,5 @@
+<svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="2" />
+    <path d="M30 8C30 8 20 20 20 30C20 40 30 52 30 52C30 52 40 40 40 30C40 20 30 8 30 8Z" fill="currentColor" />
+    <circle cx="30" cy="28" r="4" fill="var(--color-bg)" />
+</svg>

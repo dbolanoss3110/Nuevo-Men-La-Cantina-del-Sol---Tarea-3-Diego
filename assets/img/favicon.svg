@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="chileGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#E85D04"/>
+      <stop offset="50%" style="stop-color:#D00000"/>
+      <stop offset="100%" style="stop-color:#9D0208"/>
+    </linearGradient>
+    <linearGradient id="stemGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#40916C"/>
+      <stop offset="100%" style="stop-color:#2D6A4F"/>
+    </linearGradient>
+  </defs>
+  
+  <!-- Tallo del chile -->
+  <path d="M32 8 C28 8 26 12 26 16 L26 20 C26 22 28 24 32 24 C36 24 38 22 38 20 L38 16 C38 12 36 8 32 8" fill="url(#stemGrad)"/>
+  
+  <!-- Cuerpo del chile -->
+  <path d="M24 22 C16 26 14 36 16 46 C18 54 24 60 32 60 C40 60 46 54 48 46 C50 36 48 26 40 22 C38 21 34 20 32 20 C30 20 26 21 24 22 Z" fill="url(#chileGrad)"/>
+  
+  <!-- Brillo del chile -->
+  <ellipse cx="26" cy="36" rx="4" ry="8" fill="rgba(255,255,255,0.2)"/>
+  
+  <!-- Detalle decorativo -->
+  <circle cx="32" cy="14" r="2" fill="#1B4332"/>
+</svg>

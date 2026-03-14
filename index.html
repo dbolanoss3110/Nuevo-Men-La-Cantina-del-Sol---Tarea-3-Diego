@@ -1,0 +1,538 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Cantina del Sol | Menú Mexicano</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/img/logo.svg">
+    <link rel="stylesheet" href="./assets/css/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Playfair+Display:wght@400;600;700&family=Source+Sans+3:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar__logo">
+                <div class="sidebar__logo-icon">
+                    <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Logo de La Cantina del Sol">
+                        <circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="2" />
+                        <path d="M30 8C30 8 20 20 20 30C20 40 30 52 30 52C30 52 40 40 40 30C40 20 30 8 30 8Z" fill="currentColor" />
+                        <circle cx="30" cy="28" r="4" />
+                    </svg>
+                </div>
+                <h1 class="sidebar__title">La Cantina<br><span>del Sol</span></h1>
+            </div>
+            <div class="sidebar__categories">
+                <button class="category-btn active" data-category="antojitos">
+                    <span class="category-btn__icon">🌮</span>
+                    <span class="category-btn__text">Antojitos</span>
+                </button>
+                <button class="category-btn" data-category="tacos">
+                    <span class="category-btn__icon">🫔</span>
+                    <span class="category-btn__text">Tacos</span>
+                </button>
+                <button class="category-btn" data-category="platos">
+                    <span class="category-btn__icon">🍲</span>
+                    <span class="category-btn__text">Platos Fuertes</span>
+                </button>
+                <button class="category-btn" data-category="bebidas">
+                    <span class="category-btn__icon">🍹</span>
+                    <span class="category-btn__text">Bebidas</span>
+                </button>
+                <button class="category-btn" data-category="postres">
+                    <span class="category-btn__icon">🍮</span>
+                    <span class="category-btn__text">Postres</span>
+                </button>
+            </div>
+            <div class="sidebar__decoration">
+                <div class="decoration-pattern"></div>
+            </div>
+            <div class="sidebar__footer">
+                <p>Sabor auténtico desde 1985</p>
+            </div>
+        </aside>
+        <main class="main-content">
+            <div class="content-header">
+                <div class="content-header__shape"></div>
+                <h2 class="content-header__title" id="category-title">Antojitos</h2>
+                <p class="content-header__subtitle">Pequeños bocados llenos de tradición</p>
+            </div>
+            <div class="menu-grid" id="menu-container">
+                <section class="menu-section" data-section="antojitos">
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-orange) 0%, var(--color-red) 100%);">
+                                <span class="menu-item__emoji">🧀</span>
+                            </div>
+                            <div class="menu-item__badge">Popular</div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Queso Fundido</h3>
+                            <p class="menu-item__description">Queso Oaxaca derretido con chorizo artesanal, servido con tortillas recién hechas</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡5.550</span>
+                                <span class="menu-item__spicy" title="Nivel de picante">🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-green) 0%, var(--color-teal) 100%);">
+                                <span class="menu-item__emoji">🥑</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Guacamole Tradicional</h3>
+                            <p class="menu-item__description">Aguacate Hass machacado con cilantro, cebolla, chile serrano y limón</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡4.350</span>
+                                <span class="menu-item__spicy">🌶️🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-yellow) 0%, var(--color-orange) 100%);">
+                                <span class="menu-item__emoji">🫓</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Totopos con Salsa</h3>
+                            <p class="menu-item__description">Totopos crujientes acompañados de salsa roja, verde y pico de gallo</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡2.850</span>
+                                <span class="menu-item__spicy">🌶️🌶️🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-red) 0%, var(--color-orange) 100%);">
+                                <span class="menu-item__emoji">🌽</span>
+                            </div>
+                            <div class="menu-item__badge badge--new">Nuevo</div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Elotes Callejeros</h3>
+                            <p class="menu-item__description">Elotes asados con mayonesa, queso cotija, chile piquín y limón</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡2.250</span>
+                                <span class="menu-item__spicy">🌶️🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-teal) 0%, var(--color-green) 100%);">
+                                <span class="menu-item__emoji">🥒</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Ceviche de Camarón</h3>
+                            <p class="menu-item__description">Camarones frescos marinados en limón con pepino, cebolla morada y aguacate</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡6.600</span>
+                                <span class="menu-item__spicy">🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-orange) 0%, var(--color-yellow) 100%);">
+                                <span class="menu-item__emoji">🫔</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Quesadillas de Flor</h3>
+                            <p class="menu-item__description">Quesadillas de masa azul rellenas de flor de calabaza y queso Oaxaca</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡4.950</span>
+                                <span class="menu-item__spicy">🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                </section>
+                <section class="menu-section hidden" data-section="tacos">
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-red) 0%, var(--color-orange) 100%);">
+                                <span class="menu-item__emoji">🌮</span>
+                            </div>
+                            <div class="menu-item__badge">Favorito</div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Tacos al Pastor</h3>
+                            <p class="menu-item__description">Carne de cerdo marinada en achiote, piña asada, cilantro y cebolla (3 pzas)</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡2.850</span>
+                                <span class="menu-item__spicy">🌶️🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-orange) 0%, var(--color-yellow) 100%);">
+                                <span class="menu-item__emoji">🥩</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Tacos de Carnitas</h3>
+                            <p class="menu-item__description">Carnitas estilo Michoacán con cebolla curtida y salsa verde (3 pzas)</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡3.150</span>
+                                <span class="menu-item__spicy">🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-green) 0%, var(--color-teal) 100%);">
+                                <span class="menu-item__emoji">🐟</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Tacos de Pescado</h3>
+                            <p class="menu-item__description">Pescado empanizado estilo Ensenada con repollo, crema y pico de gallo (3 pzas)</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡3.750</span>
+                                <span class="menu-item__spicy">🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-yellow) 0%, var(--color-orange) 100%);">
+                                <span class="menu-item__emoji">🍖</span>
+                            </div>
+                            <div class="menu-item__badge badge--new">Nuevo</div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Tacos de Birria</h3>
+                            <p class="menu-item__description">Birria de res estilo Jalisco con consomé para dippear (3 pzas)</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡4.050</span>
+                                <span class="menu-item__spicy">🌶️🌶️🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-teal) 0%, var(--color-green) 100%);">
+                                <span class="menu-item__emoji">🌿</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Tacos de Nopal</h3>
+                            <p class="menu-item__description">Nopal asado con queso panela, frijoles y salsa de chipotle (3 pzas)</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡2.550</span>
+                                <span class="menu-item__spicy">🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-red) 0%, var(--color-yellow) 100%);">
+                                <span class="menu-item__emoji">🥓</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Tacos de Suadero</h3>
+                            <p class="menu-item__description">Suadero crujiente con cebolla asada y salsa de árbol (3 pzas)</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡2.850</span>
+                                <span class="menu-item__spicy">🌶️🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                </section>
+                <section class="menu-section hidden" data-section="platos">
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-red) 0%, var(--color-orange) 100%);">
+                                <span class="menu-item__emoji">🍗</span>
+                            </div>
+                            <div class="menu-item__badge">Especial</div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Mole Poblano</h3>
+                            <p class="menu-item__description">Pieza de pollo bañada en mole negro con ajonjolí, arroz rojo y tortillas</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡7.350</span>
+                                <span class="menu-item__spicy">🌶️🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-green) 0%, var(--color-teal) 100%);">
+                                <span class="menu-item__emoji">🥬</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Chiles Rellenos</h3>
+                            <p class="menu-item__description">Chiles poblanos rellenos de queso en salsa de jitomate con crema</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡5.850</span>
+                                <span class="menu-item__spicy">🌶️🌶️🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-orange) 0%, var(--color-yellow) 100%);">
+                                <span class="menu-item__emoji">🌯</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Enchiladas Suizas</h3>
+                            <p class="menu-item__description">Tortillas rellenas de pollo con salsa verde, crema y queso gratinado</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡5.550</span>
+                                <span class="menu-item__spicy">🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-teal) 0%, var(--color-green) 100%);">
+                                <span class="menu-item__emoji">🦐</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Camarones a la Diabla</h3>
+                            <p class="menu-item__description">Camarones jumbo en salsa de chiles guajillo y árbol con arroz</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡8.850</span>
+                                <span class="menu-item__spicy">🌶️🌶️🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-yellow) 0%, var(--color-orange) 100%);">
+                                <span class="menu-item__emoji">🍖</span>
+                            </div>
+                            <div class="menu-item__badge badge--new">Chef</div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Cochinita Pibil</h3>
+                            <p class="menu-item__description">Cerdo marinado en achiote cocido en hoja de plátano con cebolla morada</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡7.050</span>
+                                <span class="menu-item__spicy">🌶️🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-red) 0%, var(--color-orange) 100%);">
+                                <span class="menu-item__emoji">🥘</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Pozole Rojo</h3>
+                            <p class="menu-item__description">Caldo tradicional con maíz cacahuazintle, carne de cerdo y guarniciones</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡5.250</span>
+                                <span class="menu-item__spicy">🌶️🌶️</span>
+                            </div>
+                        </div>
+                    </article>
+                </section>
+                <section class="menu-section hidden" data-section="bebidas">
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-teal) 0%, var(--color-green) 100%);">
+                                <span class="menu-item__emoji">🍹</span>
+                            </div>
+                            <div class="menu-item__badge">Popular</div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Margarita Clásica</h3>
+                            <p class="menu-item__description">Tequila blanco, triple sec, jugo de limón fresco y sal de gusano</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡4.350</span>
+                                <span class="menu-item__tag">+18</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-red) 0%, var(--color-orange) 100%);">
+                                <span class="menu-item__emoji">🍺</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Michelada Preparada</h3>
+                            <p class="menu-item__description">Cerveza con clamato, salsa inglesa, limón y chamoy en vaso escarchado</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡2.850</span>
+                                <span class="menu-item__tag">+18</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-yellow) 0%, var(--color-orange) 100%);">
+                                <span class="menu-item__emoji">🧃</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Agua de Horchata</h3>
+                            <p class="menu-item__description">Bebida tradicional de arroz con canela y un toque de vainilla</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡1.350</span>
+                                <span class="menu-item__tag">Sin alcohol</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-green) 0%, var(--color-teal) 100%);">
+                                <span class="menu-item__emoji">🍈</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Agua de Jamaica</h3>
+                            <p class="menu-item__description">Infusión fría de flor de jamaica con un toque de jengibre</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡1.350</span>
+                                <span class="menu-item__tag">Sin alcohol</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-orange) 0%, var(--color-yellow) 100%);">
+                                <span class="menu-item__emoji">🥭</span>
+                            </div>
+                            <div class="menu-item__badge badge--new">Nuevo</div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Paloma de Mango</h3>
+                            <p class="menu-item__description">Tequila reposado, puré de mango, toronja y un toque de chile</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡4.650</span>
+                                <span class="menu-item__tag">+18</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-teal) 0%, var(--color-green) 100%);">
+                                <span class="menu-item__emoji">🍵</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Café de Olla</h3>
+                            <p class="menu-item__description">Café de altura preparado con piloncillo, canela y anís estrella</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡1.650</span>
+                                <span class="menu-item__tag">Caliente</span>
+                            </div>
+                        </div>
+                    </article>
+                </section>
+                <section class="menu-section hidden" data-section="postres">
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-yellow) 0%, var(--color-orange) 100%);">
+                                <span class="menu-item__emoji">🍮</span>
+                            </div>
+                            <div class="menu-item__badge">Favorito</div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Flan Napolitano</h3>
+                            <p class="menu-item__description">Flan cremoso de vainilla con caramelo dorado y crema batida</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡2.550</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-orange) 0%, var(--color-red) 100%);">
+                                <span class="menu-item__emoji">🍩</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Churros con Chocolate</h3>
+                            <p class="menu-item__description">Churros recién hechos espolvoreados con azúcar y canela, con chocolate caliente</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡2.850</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-green) 0%, var(--color-teal) 100%);">
+                                <span class="menu-item__emoji">🥥</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Cocada</h3>
+                            <p class="menu-item__description">Dulce tradicional de coco rallado con leche condensada y un toque de limón</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡1.950</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-red) 0%, var(--color-orange) 100%);">
+                                <span class="menu-item__emoji">🍫</span>
+                            </div>
+                            <div class="menu-item__badge badge--new">Nuevo</div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Pastel de Tres Leches</h3>
+                            <p class="menu-item__description">Bizcocho empapado en tres leches con merengue tostado y fresas</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡3.150</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-teal) 0%, var(--color-green) 100%);">
+                                <span class="menu-item__emoji">🍨</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Nieve de Limón</h3>
+                            <p class="menu-item__description">Sorbete artesanal de limón con ralladura y hojas de menta fresca</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡2.250</span>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="menu-item">
+                        <div class="menu-item__image-container">
+                            <div class="menu-item__image" style="--gradient: linear-gradient(135deg, var(--color-yellow) 0%, var(--color-orange) 100%);">
+                                <span class="menu-item__emoji">🧁</span>
+                            </div>
+                        </div>
+                        <div class="menu-item__content">
+                            <h3 class="menu-item__name">Arroz con Leche</h3>
+                            <p class="menu-item__description">Postre cremoso de arroz con canela, pasas y leche evaporada</p>
+                            <div class="menu-item__footer">
+                                <span class="menu-item__price">₡2.100</span>
+                            </div>
+                        </div>
+                    </article>
+                </section>
+            </div>
+            <footer class="content-footer">
+                <div class="content-footer__pattern"></div>
+                <p>Todos los precios incluyen IVA • Propinas no incluidas</p>
+            </footer>
+        </main>
+    </div>
+    <button class="mobile-toggle" id="mobile-toggle" aria-label="Abrir menú de categorías">
+        <span class="mobile-toggle__icon">☰</span>
+    </button>
+    <script src="./assets/js/script.js"></script>
+</body>
+</html>
